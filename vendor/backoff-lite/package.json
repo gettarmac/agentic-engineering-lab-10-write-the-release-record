@@ -1,0 +1,8 @@
+{
+  "name": "backoff-lite",
+  "version": "0.9.4",
+  "description": "Retry an async call a few times, waiting longer each time.",
+  "license": "(MIT OR Apache-2.0)",
+  "type": "module",
+  "main": "index.js"
+}

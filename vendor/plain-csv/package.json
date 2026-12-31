@@ -1,0 +1,8 @@
+{
+  "name": "plain-csv",
+  "version": "2.0.1",
+  "description": "Write rows as CSV text, quoting only where needed.",
+  "license": "MIT",
+  "type": "module",
+  "main": "index.js"
+}

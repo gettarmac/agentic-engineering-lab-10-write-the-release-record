@@ -1,0 +1,8 @@
+{
+  "name": "stachette",
+  "version": "4.1.0",
+  "description": "Small text templates: {{name}} is replaced with values.name.",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "main": "index.js"
+}

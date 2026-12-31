@@ -1,0 +1,7 @@
+# Licences this team accepts for a library in vendor/, one SPDX identifier a line.
+# Adding one needs the engineering lead's sign-off.
+MIT
+Apache-2.0
+BSD-2-Clause
+BSD-3-Clause
+ISC
